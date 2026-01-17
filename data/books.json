@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "the great gatsby",
+        "year": 1925,
+        "price": 10.99
+    },
+    {
+        "id": 2,
+        "title": "inception",
+        "year": 2010,
+        "price": 14.99
+    },
+    {
+        "id": 3,
+        "title": "the matrix",
+        "year": 1999,
+        "price": 12.5
+    },
+    {
+        "id": 4,
+        "title": "interstellar",
+        "year": 2014,
+        "price": 15.49
+    },
+    {
+        "id": 5,
+        "title": "parasite",
+        "year": 2019,
+        "price": 13.75
+    }
+]
